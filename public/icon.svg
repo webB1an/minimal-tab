@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Background: Dark rounded square matching the app theme -->
+  <rect width="128" height="128" rx="28" fill="#111827"/>
+  
+  <!-- Decorative Gradient -->
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" /> <!-- Blue -->
+      <stop offset="100%" style="stop-color:#a855f7;stop-opacity:1" /> <!-- Purple -->
+    </linearGradient>
+  </defs>
+
+  <!-- Timer Ring -->
+  <circle cx="64" cy="64" r="38" stroke="url(#grad)" stroke-width="10" fill="none" stroke-linecap="round" opacity="0.9"/>
+  
+  <!-- Clock Hands -->
+  <path d="M64 36V64L82 76" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.9"/>
+  
+  <!-- Center Dot -->
+  <circle cx="64" cy="64" r="6" fill="white"/>
+</svg>

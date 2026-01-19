@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Minimal Tab",
+  "version": "1.0.0",
+  "description": "A minimal, feature-rich new tab dashboard.",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": [
+    "storage",
+    "bookmarks",
+    "topSites",
+    "geolocation"
+  ],
+  "action": {
+    "default_icon": "icon.png",
+    "default_title": "Minimal Tab"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

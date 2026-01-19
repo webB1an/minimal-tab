@@ -1,0 +1,7 @@
+{
+  "name": "Minimal Tab - Ultimate New Tab",
+  "description": "A highly customizable, efficiency-focused new tab page replacement featuring weather, pomodoro timer, todo list, and unified search.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
